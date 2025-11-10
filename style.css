@@ -1,0 +1,86 @@
+body {
+  font-family: "Helvetica";
+  background-color: #8089BE;
+  color: #2E0249;
+  text-align: center;
+  padding: 25px;
+}
+
+h1, h2, h3 {
+  font-family: "Helvetica";
+  color: #8D9BC8;
+}
+
+.card {
+  background-color: #EEEEEE;
+  padding: 50px;
+  width: 500px;
+  margin: 25px auto;
+  border-radius: 5px;
+  border: 1px solid #EAEAEA;
+  box-shadow: 0 0 16px rgba(0,0,0,0.1);
+}
+
+#profile-pic {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+}
+a {
+  text-decoration: none;
+  color: rgb(153, 90, 159);
+  font-size: 12px;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  color: #8D9BC8;
+}
+
+#clique {
+  color: white;
+  background-color: rgb(141, 95, 173);
+  padding: 15px;
+  width: 200px;
+  margin: 25px auto;
+  display:inline-block;
+  border-radius: 5px;
+  border: 1px solid #EAEAEA;
+  box-shadow: 0 0 16px rgba(0,0,0,0.1);
+}
+
+ul {
+  padding:5px;
+}
+
+li {
+  display:inline;
+  text-align:center;
+}
+
+.fa-brands {
+  font-size: 50px;
+}
+
+
+@media (max-width: 960px) {
+  /* For a screen < 960px, this CSS will be read */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* For a screen < 720px, this CSS will be read */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* For a screen < 540px, this CSS will be read */
+  .container {
+    width: 300px;
+  }
+}
